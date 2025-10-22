@@ -156,8 +156,8 @@ pre_install(){
     fi
     # Set shadowsocks-go config password
     echo "Please enter password for shadowsocks-go:"
-    read -p "(Default password: teddysun.com):" shadowsockspwd
-    [ -z "${shadowsockspwd}" ] && shadowsockspwd="teddysun.com"
+    read -p "(Default password: 147258):" shadowsockspwd
+    [ -z "${shadowsockspwd}" ] && shadowsockspwd="147258"
     echo
     echo "---------------------------"
     echo "password = ${shadowsockspwd}"
