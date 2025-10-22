@@ -167,6 +167,7 @@ pre_install(){
     while true
     do
     dport=$(shuf -i 9000-19999 -n 1)
+    dport=9000
     echo -e "Please enter a port for shadowsocks-go [1-65535]"
     read -p "(Default port: ${dport}):" shadowsocksport
     [ -z "${shadowsocksport}" ] && shadowsocksport=${dport}
